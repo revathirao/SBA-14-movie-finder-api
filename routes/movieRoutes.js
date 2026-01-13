@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const movieController = require("../controllers/movieController");
 
-router.get("/", movieController.searchMovies);
-router.post("/", movieController.getMovieDetails);
+router.get("/search", movieController.searchMovies);
+router.post("/movies/:id", movieController.getMovieDetails);
 
 module.exports = router;

@@ -1,7 +1,7 @@
-const axios = require('axios');
+const axios = require("axios");
 
-const jsonplaceholderClient = axios.create({
-  baseURL: 'http://www.omdbapi.com/'
+const omdbApiClient = axios.create({
+   baseURL: "http://www.omdbapi.com/",
 });
 
-module.exports = jsonplaceholderClient;
+module.exports = omdbApiClient;
