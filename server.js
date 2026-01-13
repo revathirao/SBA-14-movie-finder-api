@@ -2,12 +2,12 @@ require("dotenv").config();
 const express = require("express");
 const app = express();
 const PORT = process.env.PORT || 3001;
-const usersRouter = require("./routes/users-router");
+const movieRoutes = require("./routes/movieRoutes");
 
 app.use(express.json());
 app.use(express.urlencoded());
 
-app.use("/api/users", usersRouter);
+app.use("/api", movieRoutes);
 
 app.get("/", (req, res) => {
    res.send("<h1>Welcome to my API!</h1>");
