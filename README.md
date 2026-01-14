@@ -65,3 +65,7 @@ PORT=3001
 
 npm run dev 0
 The server will run at http://localhost:3001
+
+ ## References
+ https://github.com/axios/axios#request-config - for params
+ https://axios-http.com/docs/req_config-- for get 
